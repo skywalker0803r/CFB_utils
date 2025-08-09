@@ -1,0 +1,8 @@
+y1 y2 y3的kalman_filter的參數都不太一樣 要記得考慮到
+y1是def apply_kalman_filter(series,transition_covariance=0.3,observation_covariance=1.0,initial_state_covariance=1.0):
+y2是apply_kalman_filter(series,transition_covariance=0.1,observation_covariance=1.0,initial_state_covariance=1.0):
+然後為什麼
+Y1 預測結果：{'datetime': 74591, 'prediction': np.float32(0.9470844), 'true_value': np.float64(0.9474630438029942), 'abs_error': np.float64(0.0003786169231113634), 'threshold': np.float64(0.0003786169231113634)}
+Y2 預測結果：{'datetime': 74591, 'prediction': np.float32(0.89979434), 'true_value': np.float64(0.9133271175634357), 'abs_error': np.float64(0.013532777429768661), 'threshold': np.float64(0.013532777429768661)}
+Y3 預測結果：11.033811210351871
+Y3就是跟別人不一樣
