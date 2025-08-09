@@ -142,7 +142,7 @@ axes[2].grid(True)
 # Set initial limits (can be adjusted dynamically or based on full data range)
 axes[0].set_ylim(df_y1[['true_value', 'prediction']].min().min() * 0.9, df_y1[['true_value', 'prediction']].max().max() * 1.1)
 axes[1].set_ylim(df_y2[['true_value', 'prediction']].min().min() * 0.9, df_y2[['true_value', 'prediction']].max().max() * 1.1)
-axes[2].set_ylim(df_y3[['true_value', 'prediction']].min().min() * 0.9, df_y3[['true_value', 'prediction']].max().max() * 1.1)
+axes[2].set_ylim(0, 100)
 
 # Function to update the plot for each frame
 def update(frame):
